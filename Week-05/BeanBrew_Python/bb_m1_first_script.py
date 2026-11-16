@@ -53,3 +53,18 @@ print(qty + 1)
 customer_class = 'VIP'
 store_2 = 'Kendall Square'
 print(customer_class, store_2)
+
+# 1. In Task 2.2 nothing printed because we were missing the end ),meaning
+# it's a syntax error. Whereas in Task 1.5, it is able to read line by line
+# and it wasn't able to run the type error. 
+
+# 2. The last line tells us what went wrong. The rest tells you where it
+# went wrong and how the program got there. 
+
+# 3. '7' is a string, and 7 is an integer. You can only add integers
+
+# 4. Syntax error: Missing colon, unclosed bracket, typo in a keyword
+# Indentation error: Extra or missing spaces at the start of the line
+# Name error: Using a variable before it's defined, or a typo in its name
+# Type error: Adding or Concatenating a string and a number without casting
+# Value error: Right type but invalid value
